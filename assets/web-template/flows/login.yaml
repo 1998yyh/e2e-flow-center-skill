@@ -1,0 +1,23 @@
+id: user-login
+name: User login
+description: Verify a user can register and sign in.
+category: authentication
+enabled: true
+alwaysRunOnAffected: true
+steps:
+  - id: open-login
+    title: Open the login page
+  - id: submit-credentials
+    title: Submit mocked credentials
+  - id: verify-dashboard
+    title: Verify the dashboard opens
+test:
+  source: external
+  projectRoot: ../..
+  spec: tests/auth.spec.js
+paths:
+  - public/**
+  - server.js
+tags:
+  - smoke
+  - critical

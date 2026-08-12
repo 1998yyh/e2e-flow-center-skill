@@ -1,0 +1,14 @@
+name: current-project
+root: ../..
+baseUrl: http://localhost:3000
+gitBase: HEAD~1
+webServer:
+  command: npm run start
+  cwd: ../..
+  healthUrl: http://localhost:3000
+  timeout: 120000
+execution:
+  browsers:
+    - chromium
+  workers: 1
+  retries: 0

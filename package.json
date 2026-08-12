@@ -1,0 +1,12 @@
+{
+  "name": "e2e-flow-center-skill",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "test": "node --test test/init-project.test.cjs test/maintenance.test.cjs test/catalog.test.cjs test/api.test.cjs"
+  },
+  "dependencies": {
+    "picomatch": "^4.0.2",
+    "yaml": "^2.6.1"
+  }
+}

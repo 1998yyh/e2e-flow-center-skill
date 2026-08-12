@@ -1,0 +1,4 @@
+interface:
+  display_name: "E2E Flow Center"
+  short_description: "Create and maintain project-local Playwright flow dashboards"
+  default_prompt: "Use $e2e-flow-center to initialize an E2E Flow Center for the current project."
